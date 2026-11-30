@@ -1,6 +1,6 @@
 # Git learning guides
 
-George Fifth's GitQuest is a browser-based Git practice game. The repository has **14 Git learning page routes**. This public set contains **15 readable guides**.
+George Fifth's GitQuest is a browser-based Git practice game. The repository has **15 Git learning page routes**. This public set contains **16 readable guides**.
 
 ## Learn and practice
 
@@ -11,6 +11,7 @@ George Fifth's GitQuest is a browser-based Git practice game. The repository has
 - [How do I practice my first Git commit online?](git-first-commit-practice.md) Stage and commit a file in the browser.
 - [How can I practice Git branching in a browser game?](git-branching-practice.md) Create a branch and watch `main` stay put.
 - [What is a Git tag example I can practice?](git-tag-example.md) Mark a commit and check its place on a graph.
+- [How do I cherry-pick one Git commit?](git-cherry-pick-example.md) Copy one finished fix without merging unfinished work.
 - [How can I practice resolving a Git merge conflict online?](git-merge-conflict-practice.md) Edit conflict markers and finish a merge.
 - [How do I practice Git rebase?](git-rebase-practice.md) Replay feature work above the latest main commit and check the graph.
 - [How do I practice Git reset --hard HEAD~1?](git-reset-hard-head-1.md) Rewind one simulated commit and check what the branch loses.
