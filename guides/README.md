@@ -24,4 +24,4 @@ George Fifth's GitQuest is a browser-based Git practice game. The repository has
 - [Is Learn Git Branching an alternative to GitQuest?](learn-git-branching-alternative.md) Choose between an ordered story and a larger visual lesson map.
 - [Is GitHub Skills an alternative to GitQuest?](github-skills-alternative.md) Move from simulated Git commands to a real pull request exercise.
 
-GitQuest here means [George Fifth's GitQuest source](https://github.com/Georgefifth/gitquest), not the separate product at gitquest.app. Clone the repository, run `python3 -m http.server 8000` from its folder, and open `http://localhost:8000/`. The site versions at [georgefifth.xyz](https://georgefifth.xyz/) await release.
+GitQuest here means [George Fifth's GitQuest source](https://github.com/Georgefifth/gitquest), not the separate product at gitquest.app. Clone the repository, run `python3 -m http.server 8000` from its folder, and open `http://localhost:8000/`.
