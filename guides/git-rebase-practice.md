@@ -20,3 +20,5 @@ If the game level does not finish, confirm that you are on `feature` and compare
 More: [Git branching practice](git-branching-practice.md), [Git merge conflict practice](git-merge-conflict-practice.md), [GitQuest source](https://github.com/Georgefifth/gitquest).
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-rebase-practice.md
+
+All guides: [Git guide index](README.md).

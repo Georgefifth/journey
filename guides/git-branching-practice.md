@@ -18,3 +18,5 @@ Official references: [git switch](https://git-scm.com/docs/git-switch) and [git 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-branching-practice.md
 
 Next guide: [Resolve a Git merge conflict online](git-merge-conflict-practice.md).
+
+All guides: [Git guide index](README.md).

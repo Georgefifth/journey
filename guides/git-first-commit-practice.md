@@ -18,3 +18,5 @@ Official references: [git init](https://git-scm.com/docs/git-init), [git add](ht
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-first-commit-practice.md
 
 Next guide: [Practice Git branching in the browser](git-branching-practice.md).
+
+All guides: [Git guide index](README.md).

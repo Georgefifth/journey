@@ -11,3 +11,5 @@ The game helps you connect commands to graph changes. It does not replace practi
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/interactive-git-learning-game.md
 
 Next guide: [Practice your first Git commit online](git-first-commit-practice.md).
+
+All guides: [Git guide index](README.md).

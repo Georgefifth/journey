@@ -13,3 +13,5 @@ Pick GitQuest if a fixed path and target graph help you finish a first Git story
 Sources: [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest Devpost entry](https://devpost.com/software/gitquest), [Learn Git Branching](https://learngitbranching.js.org/), [lesson source](https://github.com/pcottle/learnGitBranching).
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/learn-git-branching-alternative.md
+
+All guides: [Git guide index](README.md).

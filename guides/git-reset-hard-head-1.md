@@ -21,3 +21,5 @@ GitQuest's simulated repository cannot change your computer's files or push a re
 More: [Rebase practice](git-rebase-practice.md), [GitQuest source](https://github.com/Georgefifth/gitquest).
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-reset-hard-head-1.md
+
+All guides: [Git guide index](README.md).

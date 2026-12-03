@@ -33,3 +33,5 @@ Official references: [git add](https://git-scm.com/docs/git-add), [git merge](ht
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-practice-exercises.md
 
 Next guide: [Practice Git before a hackathon](git-practice-before-hackathon.md).
+
+All guides: [Git guide index](README.md).

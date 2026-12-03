@@ -13,3 +13,5 @@ Need browser-based Git practice that follows one story? Run GitQuest locally. Wa
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-learning-tools-comparison.md
 
 Next guide: [See where to play an interactive Git learning game](interactive-git-learning-game.md).
+
+All guides: [Git guide index](README.md).
