@@ -13,3 +13,5 @@ GitQuest fits a short path that starts immediately in the browser. Oh My Git! fi
 Sources: [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest Devpost entry](https://devpost.com/software/gitquest), [Oh My Git! official site](https://ohmygit.org/).
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/oh-my-git-alternative.md
+
+All guides: [Git guide index](README.md).

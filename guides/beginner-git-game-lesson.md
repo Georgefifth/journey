@@ -18,3 +18,5 @@ Official references: [git add](https://git-scm.com/docs/git-add) and [git switch
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/beginner-git-game-lesson.md
 
 Next guide: [Compare GitQuest with two other Git games](git-learning-tools-comparison.md).
+
+All guides: [Git guide index](README.md).

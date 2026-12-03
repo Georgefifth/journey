@@ -11,3 +11,5 @@ Repeat this skill in a disposable local repository before resolving a conflict i
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-merge-conflict-practice.md
 
 Next guide: [Try six Git practice exercises](git-practice-exercises.md).
+
+All guides: [Git guide index](README.md).

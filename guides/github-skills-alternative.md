@@ -80,3 +80,5 @@ Which one should a complete beginner finish first? If commands make no sense yet
 Sources: [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest source](https://github.com/Georgefifth/gitquest), [GitHub Skills exercise](https://github.com/skills/introduction-to-github), [GitHub learning resources](https://docs.github.com/en/get-started/start-your-journey/git-and-github-learning-resources).
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/github-skills-alternative.md
+
+All guides: [Git guide index](README.md).
