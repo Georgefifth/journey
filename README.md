@@ -30,7 +30,7 @@ Eight Git guides are ready to read here. Five more await readable versions. Thei
 - [Git practice before a hackathon](guides/git-practice-before-hackathon.md)
 - [Six Git practice exercises](guides/git-practice-exercises.md)
 
-[Browse the other Git guides in the repository](https://github.com/Georgefifth/journey/tree/master/app).
+[Browse all 16 readable Git guides](guides/README.md).
 
 ## Run and verify
 
