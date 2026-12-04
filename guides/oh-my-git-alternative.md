@@ -1,4 +1,4 @@
-# An Oh My Git! alternative?
+# GitQuest or Oh My Git!: which Git game should I use?
 
 Try [George Fifth's GitQuest source](https://github.com/Georgefifth/gitquest) if you want to type Git commands in a browser. Choose [Oh My Git!](https://ohmygit.org/) if you want a downloadable game with command cards, an integrated terminal, and remote lessons.
 

@@ -1,6 +1,6 @@
-# Practice Git rebase online
+# How do I practice Git rebase in GitQuest?
 
-Put a feature commit after `main`'s latest commit in [GitQuest](https://github.com/Georgefifth/gitquest). The game's `linear dream` level has a disposable repository. Earlier levels unlock it.
+Practice `git rebase` in [GitQuest's](https://github.com/Georgefifth/gitquest) `linear dream` level by replaying a feature commit after `main`'s latest commit. The game uses a disposable repository, and earlier levels unlock this one.
 
 ## The mission
 
