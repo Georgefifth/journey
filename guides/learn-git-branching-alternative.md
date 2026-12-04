@@ -1,6 +1,6 @@
-# GitQuest or Learn Git Branching?
+# GitQuest or Learn Git Branching: which should I use?
 
-Want a short Git story or a larger lesson map? [GitQuest](https://github.com/Georgefifth/gitquest) has 11 linked browser challenges. [Learn Git Branching](https://learngitbranching.js.org/) lets you pick from more visual lessons.
+Compare [GitQuest's](https://github.com/Georgefifth/gitquest) 11 linked Git challenges with [Learn Git Branching's](https://learngitbranching.js.org/) larger visual lesson map. Choose by whether you want a short guided story or more lessons to pick from.
 
 | Topic | GitQuest | Learn Git Branching |
 | --- | --- | --- |

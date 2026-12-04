@@ -1,6 +1,6 @@
-# Git reset --hard HEAD~1
+# How do I practice git reset --hard HEAD~1 safely?
 
-Practice rewinding one commit in [GitQuest's](https://github.com/Georgefifth/gitquest) disposable `time travel` level. Earlier levels unlock it. This command can discard real work, so use the game before trying it in a project.
+Practice `git reset --hard HEAD~1` in [GitQuest's](https://github.com/Georgefifth/gitquest) disposable `time travel` level to see a branch move back one commit. Earlier levels unlock it. This command can discard real work, so use the game before trying it in a project.
 
 ## What the command does
 
