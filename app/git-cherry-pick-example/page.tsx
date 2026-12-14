@@ -53,7 +53,7 @@ export default function GitCherryPickExample() {
         </section>
         <nav aria-label="Related Git guides" className="mx-auto mt-14 max-w-2xl border-t border-[var(--dq-border)] pt-7">
           <p className="pixel-font text-[9px] leading-relaxed text-[var(--dq-gold)]">CONTINUE LEARNING</p>
-          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-xl"><Link href="/git-rebase-practice" className="underline hover:text-[var(--dq-gold)]">Git rebase practice</Link><a href="https://github.com/Georgefifth/journey/blob/master/guides/README.md" className="underline hover:text-[var(--dq-gold)]">All readable Git guides</a></div>
+          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-xl"><Link href="/git-rebase-practice" className="underline hover:text-[var(--dq-gold)]">Git rebase practice</Link><Link href="/git-stash-example" className="underline hover:text-[var(--dq-gold)]">Git stash example</Link><a href="https://github.com/Georgefifth/journey/blob/master/guides/README.md" className="underline hover:text-[var(--dq-gold)]">All readable Git guides</a></div>
         </nav>
       </article>
     </main>
