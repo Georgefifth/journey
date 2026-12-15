@@ -1,6 +1,6 @@
 # Git learning guides
 
-George Fifth's GitQuest is a browser-based Git practice game. The repository has **16 Git learning page routes**. This public set contains **19 readable guides**.
+George Fifth's GitQuest is a browser-based Git practice game. The repository has **16 Git learning page routes**. This public set contains **20 readable guides**.
 
 ## Learn and practice
 
@@ -18,6 +18,7 @@ George Fifth's GitQuest is a browser-based Git practice game. The repository has
 - [How do I practice Git rebase?](git-rebase-practice.md) Replay feature work above the latest main commit and check the graph.
 - [How do I practice Git reset --hard HEAD~1?](git-reset-hard-head-1.md) Rewind one simulated commit and check what the branch loses.
 - [How do I recover a commit after a local reset?](git-reflog-recovery-example.md) Find the old tip in reflog and save it on a rescue branch.
+- [What is the difference between Git fetch and pull?](git-fetch-vs-pull.md) Inspect a remote commit before updating your local branch.
 
 ## Compare learning tools
 
