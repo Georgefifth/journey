@@ -2,6 +2,8 @@
 
 Practice `git rebase` in [GitQuest's](https://github.com/Georgefifth/gitquest) `linear dream` level by replaying a feature commit after `main`'s latest commit. The game uses a disposable repository, and earlier levels unlock this one.
 
+First, [run GitQuest locally](git-practice-exercises.md#start-the-game), then play the earlier levels to unlock `linear dream`.
+
 ## The mission
 
 The level starts with two branches from one base commit. `feature` contains `feature work`. `main` contains `main advances`. Make one line of history: base, then `main advances`, then the replayed feature work. Finish on `feature`.

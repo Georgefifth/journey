@@ -2,6 +2,8 @@
 
 Use [George Fifth's GitQuest](https://github.com/Georgefifth/gitquest) for a 35-minute hands-on browser lesson. Learners type commands and inspect a repository graph. The branch level requires earlier levels to be unlocked, so allow extra time for a new class.
 
+Before class, [run GitQuest locally](git-practice-exercises.md#start-the-game), then open the first level in your browser.
+
 | Time | Activity | What learners should see |
 | --- | --- | --- |
 | 00–04 | Open GitQuest. Point out the terminal, objective, and graph. Ask what a saved change might look like. | An empty or prepared repository. |

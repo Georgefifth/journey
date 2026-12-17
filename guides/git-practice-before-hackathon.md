@@ -2,6 +2,8 @@
 
 Practice commits and branches in [George Fifth's interactive Git game](https://github.com/Georgefifth/gitquest) before your next hackathon. Make one commit, move one branch, and read the result. Then repeat the skills in a disposable local folder.
 
+First, [run GitQuest locally](git-practice-exercises.md#start-the-game) and open it in your browser.
+
 ## In the browser
 
 1. Play `01 wake up, repo` and initialize the repository with `git init`.

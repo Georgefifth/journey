@@ -2,6 +2,8 @@
 
 Practice Git branching in [George Fifth's GitQuest](https://github.com/Georgefifth/gitquest) by creating a `feature` branch and checking that `main` stays put. Choose `branching out` after its earlier levels unlock. This level starts with `app.js` committed on `main`.
 
+First, [run GitQuest locally](git-practice-exercises.md#start-the-game), then play the earlier levels to unlock `branching out`.
+
 ```sh
 git switch -c feature
 touch feature.js

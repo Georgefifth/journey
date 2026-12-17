@@ -2,6 +2,8 @@
 
 Practice `git reset --hard HEAD~1` in [GitQuest's](https://github.com/Georgefifth/gitquest) disposable `time travel` level to see a branch move back one commit. Earlier levels unlock it. This command can discard real work, so use the game before trying it in a project.
 
+First, [run GitQuest locally](git-practice-exercises.md#start-the-game), then play the earlier levels to unlock `time travel`.
+
 ## What the command does
 
 `HEAD` names the current commit. `HEAD~1` names its first parent. `git reset --hard HEAD~1` moves the current branch to that parent and updates tracked files and the index to match it.
