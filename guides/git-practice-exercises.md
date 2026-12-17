@@ -2,6 +2,18 @@
 
 Try six Git practice exercises in [George Fifth's GitQuest](https://github.com/Georgefifth/gitquest), covering commits, branches, merges, conflicts, tags, and remotes. Work through its levels in order. Before each command, predict the graph. Compare the result with each check. Use the hint and answer only when needed. The game uses simulated repositories and will not change your local files.
 
+## Start the game
+
+The hosted demo is unavailable. Run GitQuest from its [public source](https://github.com/Georgefifth/gitquest) instead:
+
+```sh
+git clone https://github.com/Georgefifth/gitquest.git
+cd gitquest
+python3 -m http.server 8000
+```
+
+Open [http://localhost:8000/](http://localhost:8000/) in your browser. Press Enter at the title screen, then play the levels in order. Leave the server running while you practice.
+
 ## 1. Make a commit you can find
 
 **Task:** Initialize the empty repository, add a README, and commit it. **Check:** One commit appears; your branch points to it; no change remains staged. **Hint:** Stage the file before committing. **Answer:** `git init`, create `README.md`, `git add README.md`, then `git commit -m "Add README"`.
