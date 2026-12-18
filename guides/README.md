@@ -2,6 +2,8 @@
 
 Explore 20 free Git exercises and guides, from first commits to tool comparisons.
 
+These guides are for students and first-time Git learners who want to practice before using Git in a project.
+
 George Fifth's GitQuest is a browser-based Git practice game. The repository has **16 Git learning page routes**. This public set contains **20 readable guides**.
 
 ## Learn and practice
