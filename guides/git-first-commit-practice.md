@@ -19,6 +19,8 @@ Official references: [git init](https://git-scm.com/docs/git-init), [git add](ht
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-first-commit-practice.md
 
-Next guide: [Practice Git branching in the browser](git-branching-practice.md).
+Previous guide: [Where can I play an interactive Git learning game in my browser?](interactive-git-learning-game.md).
+
+Next guide: [Which visual Git game works for a short beginner lesson?](beginner-git-game-lesson.md).
 
 All guides: [Git guide index](README.md).

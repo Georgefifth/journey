@@ -88,3 +88,9 @@ Use `git revert --abort` if you decide the paused revert is wrong. It returns to
 For a merge commit, plain `git revert <merge-hash>` is not enough. Git needs a mainline parent, such as `git revert -m 1 <merge-hash>`. That choice can affect later merges, so inspect the parents and read the [official Git revert manual](https://git-scm.com/docs/git-revert) before doing it on shared work.
 
 If you want to move one finished commit between branches instead of undoing it, use the [Git cherry-pick example](git-cherry-pick-example.md). The [guide index](README.md) lists all the readable Git lessons.
+
+Previous guide: [How do I practice Git rebase in GitQuest?](git-rebase-practice.md).
+
+Next guide: [How do I practice git reset --hard HEAD~1 safely?](git-reset-hard-head-1.md).
+
+All guides: [Git guide index](README.md).

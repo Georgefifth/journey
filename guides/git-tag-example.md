@@ -51,3 +51,9 @@ If you marked the wrong commit, inspect it with `git show v1.0`. Remove the loca
 ## What to practice next
 
 Try the [six Git practice exercises](git-practice-exercises.md) for a longer graph workout. The [Git branching guide](git-branching-practice.md) shows why a branch label moves while a tag does not. The [guide index](README.md) links the rest.
+
+Previous guide: [How can I practice resolving a Git merge conflict online?](git-merge-conflict-practice.md).
+
+Next guide: [Git fetch vs pull: inspect remote changes before updating your branch](git-fetch-vs-pull.md).
+
+All guides: [Git guide index](README.md).

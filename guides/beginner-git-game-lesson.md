@@ -19,6 +19,8 @@ Official references: [git add](https://git-scm.com/docs/git-add) and [git switch
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/beginner-git-game-lesson.md
 
-Next guide: [Compare GitQuest with two other Git games](git-learning-tools-comparison.md).
+Previous guide: [How do I practice my first Git commit online?](git-first-commit-practice.md).
+
+Next guide: [How can I practice Git in a game before a hackathon?](git-practice-before-hackathon.md).
 
 All guides: [Git guide index](README.md).
