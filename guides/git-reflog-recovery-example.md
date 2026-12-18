@@ -68,4 +68,6 @@ Reflogs are **local** and their entries expire. Git can remove an unreachable co
 
 The [reset guide](git-reset-hard-head-1.md) explains what `--hard` changes. If a commit is already shared and you need to undo it, use the [revert example](git-revert-example.md) to add a new inverse commit instead of rewriting shared history.
 
+Previous guide: [How do I practice git reset --hard HEAD~1 safely?](git-reset-hard-head-1.md).
+
 All guides: [Git guide index](README.md).

@@ -14,4 +14,8 @@ Sources: [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest s
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/oh-my-git-alternative.md
 
+Previous guide: [How do GitQuest, Learn Git Branching, and Oh My Git! compare?](git-learning-tools-comparison.md).
+
+Next guide: [GitQuest or Learn Git Branching: which should I use?](learn-git-branching-alternative.md).
+
 All guides: [Git guide index](README.md).

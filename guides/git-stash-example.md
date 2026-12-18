@@ -93,3 +93,9 @@ If you see a conflict while restoring a stash, run `git status`. Resolve the mar
 The [official Git stash manual](https://git-scm.com/docs/git-stash) defines `push`, `list`, `show`, `apply`, `pop`, and `drop`. The [Git book's stash chapter](https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning) gives more cases.
 
 When the interruption is over, continue with the [Git cherry-pick example](git-cherry-pick-example.md) to move a finished commit between branches. The [Git revert example](git-revert-example.md) shows how to undo a shared commit. The [guide index](README.md) lists every readable lesson.
+
+Previous guide: [Git fetch vs pull: inspect remote changes before updating your branch](git-fetch-vs-pull.md).
+
+Next guide: [Git cherry-pick example: move one fix to another branch](git-cherry-pick-example.md).
+
+All guides: [Git guide index](README.md).

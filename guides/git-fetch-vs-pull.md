@@ -70,4 +70,8 @@ Inspect both sides with `git log --oneline --left-right main...origin/main` afte
 
 The [branching practice guide](git-branching-practice.md) explains local branch tips. The [Git practice exercises](git-practice-exercises.md) include a simulated push; this lesson covers receiving a change. Read the official [fetch](https://git-scm.com/docs/git-fetch) and [pull](https://git-scm.com/docs/git-pull) manuals for the full command options.
 
+Previous guide: [Git tag example: mark a commit and check the graph](git-tag-example.md).
+
+Next guide: [Git stash example: pause unfinished work and bring it back](git-stash-example.md).
+
 All guides: [Git guide index](README.md).

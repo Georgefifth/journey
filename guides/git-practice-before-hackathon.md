@@ -35,6 +35,8 @@ The graph should show two commits. `feature` points to the second; `main` stays 
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-practice-before-hackathon.md
 
-Next guide: [Run a short beginner Git lesson](beginner-git-game-lesson.md).
+Previous guide: [Which visual Git game works for a short beginner lesson?](beginner-git-game-lesson.md).
+
+Next guide: [What Git practice exercises can I try in a browser game?](git-practice-exercises.md).
 
 All guides: [Git guide index](README.md).

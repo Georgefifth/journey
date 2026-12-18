@@ -44,6 +44,8 @@ Official references: [git add](https://git-scm.com/docs/git-add), [git merge](ht
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-practice-exercises.md
 
-Next guide: [Practice Git before a hackathon](git-practice-before-hackathon.md).
+Previous guide: [How can I practice Git in a game before a hackathon?](git-practice-before-hackathon.md).
+
+Next guide: [How can I practice Git branching in a browser game?](git-branching-practice.md).
 
 All guides: [Git guide index](README.md).

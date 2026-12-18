@@ -23,4 +23,8 @@ More: [Git branching practice](git-branching-practice.md), [Git merge conflict p
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-rebase-practice.md
 
+Previous guide: [Git cherry-pick example: move one fix to another branch](git-cherry-pick-example.md).
+
+Next guide: [Git revert example: undo one commit without changing history](git-revert-example.md).
+
 All guides: [Git guide index](README.md).
