@@ -18,9 +18,13 @@ Open [http://localhost:8000/](http://localhost:8000/) in your browser. Press Ent
 
 **Task:** Initialize the empty repository, add a README, and commit it. **Check:** One commit appears; your branch points to it; no change remains staged. **Hint:** Stage the file before committing. **Answer:** `git init`, create `README.md`, `git add README.md`, then `git commit -m "Add README"`.
 
+Practice this move in the [first commit lesson](git-first-commit-practice.md).
+
 ## 2. Leave main where it is
 
 **Task:** In `branching out`, create `feature`, switch to it, and commit a change. **Check:** `feature` moves to the new commit, while `main` stays put. **Hint:** `git switch -c feature` creates and selects the branch. **Answer:** Switch to `feature`, add and stage a small file, then commit it. Check your current branch if `main` moved.
+
+Practice this move in the [Git branching lesson](git-branching-practice.md).
 
 ## 3. Join two lines of work
 
@@ -29,6 +33,8 @@ Open [http://localhost:8000/](http://localhost:8000/) in your browser. Press Ent
 ## 4. Resolve a conflict deliberately
 
 **Task:** In `conflict resolution`, try the merge and read the markers. **Check:** `config.txt` contains exactly `v2`; no markers remain; both histories join. **Hint:** Edit the file, stage it, and complete the merge. **Answer:** Run `git merge tuning`, replace `config.txt` with `v2`, run `git add config.txt`, and commit.
+
+Practice this move in the [merge conflict lesson](git-merge-conflict-practice.md).
 
 ## 5. Mark the release point
 

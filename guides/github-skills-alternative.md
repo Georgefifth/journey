@@ -40,6 +40,8 @@ GitHub Skills also covers more than basic Git. Its course catalog includes work 
 
 ## A short lesson that uses both
 
+The [short beginner GitQuest lesson](beginner-git-game-lesson.md) shows how to teach the first commit and branch before a GitHub exercise.
+
 Begin in GitQuest with the first commit. Notice what changes after you stage a file and commit it. Before entering each command, predict whether the working files, staged files, or commit history will change. Then check the graph and the game's response. If your prediction was wrong, reset that level and explain the difference aloud.
 
 Next, try the branching level. Create the named feature branch and make one commit on it. Check that the main branch still points to the earlier commit. This is a smaller task than making a pull request, and that is the point. You can isolate one idea before GitHub adds account pages and review steps.

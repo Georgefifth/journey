@@ -85,6 +85,8 @@ If the fix is wrong for this branch, use `git cherry-pick --abort` while the ope
 
 Use a merge when the destination needs the whole branch and its branch history. Use a rebase when you are moving a line of commits onto a new base. Use cherry-pick for a selected commit, such as a tested fix needed before the rest of a feature is ready. Repeated picks of the same change can create duplicate work, so check `git log` and the file diff before you apply it again.
 
+To move a line of commits onto a new base, follow the [GitQuest rebase lesson](git-rebase-practice.md).
+
 The [official Git cherry-pick manual](https://git-scm.com/docs/git-cherry-pick) describes the command and its conflict controls. To practice a different history change, try the [Git rebase practice guide](git-rebase-practice.md). The [guide index](README.md) lists the full learning set.
 
 Previous guide: [Git stash example: pause unfinished work and bring it back](git-stash-example.md).

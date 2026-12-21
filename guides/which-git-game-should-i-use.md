@@ -12,6 +12,8 @@ All three teach through interaction. Pick the format that makes you likely to fi
 
 Want the details side by side? Read the [three-game comparison](git-learning-tools-comparison.md).
 
+Want to try the browser path? Follow the [interactive Git learning game lesson](interactive-git-learning-game.md) for a local start.
+
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/which-git-game-should-i-use.md
 
 Next guide: [How do GitQuest, Learn Git Branching, and Oh My Git! compare?](git-learning-tools-comparison.md).
