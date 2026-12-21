@@ -1,8 +1,8 @@
 # Git learning guides
 
-Students and first-time Git learners can practise with 20 free Git guides and exercises, from first commits to tool comparisons, before using Git in a project.
+Students and first-time Git learners can practise with 21 free Git guides and exercises, from first commits to tool comparisons, before using Git in a project.
 
-George Fifth's GitQuest is a browser-based Git practice game. The repository has **16 Git learning page routes**. This public set contains **20 readable guides**.
+George Fifth's GitQuest is a browser-based Git practice game. The repository has **16 Git learning page routes**. This public set contains **21 readable guides**.
 
 ## Choose a way to learn and start
 
@@ -51,6 +51,10 @@ Try six graph-checked tasks, from commits to remotes.
 ### [How can I practice Git branching in a browser game?](git-branching-practice.md)
 
 Create a branch and watch `main` stay put.
+
+### [Should I use Git switch or checkout to change branches?](git-switch-vs-checkout.md)
+
+Change branches with a clear command and keep file restoration separate.
 
 ### [How can I practice resolving a Git merge conflict online?](git-merge-conflict-practice.md)
 

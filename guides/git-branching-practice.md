@@ -21,6 +21,6 @@ Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-b
 
 Previous guide: [What Git practice exercises can I try in a browser game?](git-practice-exercises.md).
 
-Next guide: [How can I practice resolving a Git merge conflict online?](git-merge-conflict-practice.md).
+Next guide: [Should I use Git switch or checkout to change branches?](git-switch-vs-checkout.md).
 
 All guides: [Git guide index](README.md).
