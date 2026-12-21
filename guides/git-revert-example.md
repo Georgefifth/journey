@@ -85,6 +85,8 @@ Use `git revert --abort` if you decide the paused revert is wrong. It returns to
 
 `git revert` records a new commit that reverses a chosen commit. Use it when the old history must stay readable, especially on a shared branch. `git reset --hard` moves a branch pointer and discards tracked working changes. Use it only when you understand what it will remove and who has the branch. The [Git reset practice guide](git-reset-hard-head-1.md) shows a separate, disposable reset exercise.
 
+For a visual reset before using real Git, follow the [GitQuest reset lesson](git-reset-hard-head-1.md).
+
 For a merge commit, plain `git revert <merge-hash>` is not enough. Git needs a mainline parent, such as `git revert -m 1 <merge-hash>`. That choice can affect later merges, so inspect the parents and read the [official Git revert manual](https://git-scm.com/docs/git-revert) before doing it on shared work.
 
 If you want to move one finished commit between branches instead of undoing it, use the [Git cherry-pick example](git-cherry-pick-example.md). The [guide index](README.md) lists all the readable Git lessons.
