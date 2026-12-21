@@ -12,7 +12,7 @@ Repeat this skill in a disposable local repository before resolving a conflict i
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-merge-conflict-practice.md
 
-Previous guide: [How can I practice Git branching in a browser game?](git-branching-practice.md).
+Previous guide: [Should I use Git switch or checkout to change branches?](git-switch-vs-checkout.md).
 
 Next guide: [Git tag example: mark a commit and check the graph](git-tag-example.md).
 
