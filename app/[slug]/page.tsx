@@ -12,6 +12,8 @@ const missingSlugs = [
   "git-reflog-recovery-example",
 ] as const;
 
+export const dynamicParams = false;
+
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
