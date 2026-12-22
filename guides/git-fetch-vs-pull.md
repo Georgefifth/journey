@@ -1,4 +1,4 @@
-# Git fetch vs pull: inspect remote changes before updating your branch
+# What is the difference between Git fetch and pull?
 
 **Description:** Try `git fetch` and `git pull` with two local repositories. Inspect a new commit before it moves your branch.
 

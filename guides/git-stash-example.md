@@ -1,4 +1,4 @@
-# Git stash example: pause unfinished work and bring it back
+# How do I save and restore an unfinished Git edit?
 
 **Description:** Run a Git stash example in a disposable repository. Save an unfinished edit, switch tasks, restore the edit, and check what Git kept.
 

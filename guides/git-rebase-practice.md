@@ -1,4 +1,4 @@
-# How do I practice Git rebase in GitQuest?
+# How do I practice Git rebase?
 
 Practice `git rebase` in [GitQuest's](https://github.com/Georgefifth/gitquest) `linear dream` level by replaying a feature commit after `main`'s latest commit. The game uses a disposable repository, and earlier levels unlock this one.
 

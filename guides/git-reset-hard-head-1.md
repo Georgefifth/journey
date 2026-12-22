@@ -1,4 +1,4 @@
-# How do I practice git reset --hard HEAD~1 safely?
+# How do I practice Git reset --hard HEAD~1?
 
 Practice `git reset --hard HEAD~1` in [GitQuest's](https://github.com/Georgefifth/gitquest) disposable `time travel` level to see a branch move back one commit. Earlier levels unlock it. This command can discard real work, so use the game before trying it in a project.
 

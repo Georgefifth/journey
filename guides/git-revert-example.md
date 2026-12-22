@@ -1,4 +1,4 @@
-# Git revert example: undo one commit without changing history
+# How do I undo one Git commit?
 
 **Description:** Follow a tested Git revert example in a disposable repository. Find the commit, reverse it, and check that the original history remains.
 

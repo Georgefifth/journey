@@ -1,4 +1,4 @@
-# GitHub Skills alternative for Git practice
+# Is GitHub Skills an alternative to GitQuest?
 
 Learn Git commands in [GitQuest](https://github.com/Georgefifth/gitquest). Learn a real pull request workflow with [GitHub Skills](https://github.com/skills/introduction-to-github/). Use the path that matches your next task.
 

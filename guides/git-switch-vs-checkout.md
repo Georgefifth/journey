@@ -1,4 +1,4 @@
-# Git switch vs checkout: which command should I use?
+# Should I use Git switch or checkout to change branches?
 
 **Description:** Compare `git switch` and `git checkout` with a safe, local exercise. Learn how to change branches without confusing branch moves with file restoration.
 
