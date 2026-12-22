@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Practice Git rebase online | GitQuest",
+  title: "How do I practice Git rebase? | The Build Log",
   description: "Practice git rebase in a browser. Replay a feature commit on top of main, inspect the graph, and learn what changes before trying it in a real repo.",
   alternates: { canonical: "/git-rebase-practice" },
   openGraph: {

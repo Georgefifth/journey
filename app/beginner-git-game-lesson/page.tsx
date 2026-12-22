@@ -42,7 +42,7 @@ const structuredData = [
 ];
 
 export const metadata: Metadata = {
-  title: `${title} | GitQuest`,
+  title: "Which visual Git game works for a short beginner lesson? | The Build Log",
   description: "Teach a first commit and feature branch in a 35-minute GitQuest browser lesson. Includes learner steps and a check for understanding.",
   alternates: { canonical: "/beginner-git-game-lesson" },
   openGraph: {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Git stash example: save and restore unfinished work | The Build Log",
+  title: "How do I save and restore an unfinished Git edit? | The Build Log",
   description: "Try a Git stash example in a disposable repository. Save an unfinished edit, complete another task, restore the edit, and check what Git kept.",
   alternates: { canonical: "/git-stash-example" },
   openGraph: {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Git cherry-pick example: move one fix to another branch | The Build Log",
+  title: "How do I cherry-pick one Git commit? | The Build Log",
   description: "Follow a tested Git cherry-pick example. Copy one finished commit to main, check that unfinished work stayed behind, and handle a conflict.",
   alternates: { canonical: "/git-cherry-pick-example" },
   openGraph: {

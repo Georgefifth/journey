@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Interactive Git learning game: try GitQuest in your browser",
+  title: "Where can I play an interactive Git learning game in my browser? | The Build Log",
   description:
     "Practice Git commands in an 11-level browser game. See your repository change as you type, then try branches, merges, and a sandbox in GitQuest.",
   alternates: { canonical: "/interactive-git-learning-game" },

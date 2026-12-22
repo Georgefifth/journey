@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Practice Git branching online | GitQuest",
+  title: "How can I practice Git branching in a browser game? | The Build Log",
   description: "Create a feature branch, commit a file, and see why main stays put. Follow GitQuest's branching out exercise in your browser.",
   alternates: { canonical: "/git-branching-practice" },
   openGraph: {

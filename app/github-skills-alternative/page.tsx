@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "GitHub Skills alternative for Git practice | GitQuest",
+  title: "Is GitHub Skills an alternative to GitQuest? | The Build Log",
   description: "Compare GitQuest with GitHub Skills. Practice Git commands in a browser game, or learn the real GitHub pull request workflow in a guided repository.",
   alternates: { canonical: "/github-skills-alternative" },
   openGraph: {

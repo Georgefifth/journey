@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Git tag example: mark a commit and check the graph | GitQuest",
+  title: "What is a Git tag example I can practice? | The Build Log",
   description: "Practice a Git tag example on a visible commit graph. Create a lightweight tag, check its target, and learn when an annotated release tag fits better.",
   alternates: { canonical: "/git-tag-example" },
   openGraph: {
