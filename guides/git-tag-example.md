@@ -1,4 +1,4 @@
-# Git tag example: mark a commit and check the graph
+# What is a Git tag example I can practice?
 
 **Summary:** Create a lightweight Git tag, check its target, and watch it stay put as the branch moves. This [GitHub guide](https://github.com/Georgefifth/journey/blob/master/guides/git-tag-example.md) is the current public version. The [site version](https://georgefifth.xyz/git-tag-example) awaits release.
 

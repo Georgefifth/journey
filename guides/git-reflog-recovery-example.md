@@ -1,4 +1,4 @@
-# Git reflog example: recover a commit after a local reset
+# How do I recover a commit after a local reset?
 
 **Description:** Recover a committed file after a mistaken local reset. This tested exercise uses a disposable repository and a rescue branch.
 

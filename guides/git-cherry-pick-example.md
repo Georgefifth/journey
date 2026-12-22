@@ -1,4 +1,4 @@
-# Git cherry-pick example: move one fix to another branch
+# How do I cherry-pick one Git commit?
 
 **Description:** A tested Git cherry-pick example that moves one commit to another branch. Follow the commands, check the new commit, and recover from a conflict.
 
