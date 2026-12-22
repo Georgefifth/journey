@@ -4,6 +4,16 @@ Georgefifth’s living pixel-art RPG chronicle: hackathons are quests, projects 
 
 Explore **37 event stops** and **17 builds** in the [live journal](https://georgefifth.xyz/).
 
+## Learn Git with 21 free guides
+
+For students and first-time Git learners: [follow the Git course](guides/README.md).
+
+The course has three stages:
+
+1. Choose a way to learn and start.
+2. Practice Git in a project.
+3. Undo changes and recover work.
+
 ## Explore the build log
 
 - [Browse the hackathon quests and builds](https://georgefifth.xyz/) in the live journal.
