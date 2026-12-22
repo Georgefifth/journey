@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Git reset --hard HEAD~1: practice the last-commit reset | GitQuest",
+  title: "How do I practice Git reset --hard HEAD~1? | The Build Log",
   description: "See what git reset --hard HEAD~1 removes, then practice rewinding one commit in GitQuest's browser-based time travel level.",
   alternates: { canonical: "/git-reset-hard-head-1" },
   openGraph: {

@@ -7,7 +7,7 @@ const title = "Git practice exercises: six checks you can finish in a browser";
 const description = "Practice Git commits, branches, merges, tags, and remotes through six short GitQuest challenges. Check the graph after each exercise.";
 
 export const metadata: Metadata = {
-  title: `${title} | GitQuest`,
+  title: "What Git practice exercises can I try in a browser game? | The Build Log",
   description,
   alternates: { canonical: "/git-practice-exercises" },
   openGraph: { title, description, url, siteName: "The Build Log", type: "article", images: [{ url: "/og.png", width: 1200, height: 630, alt: "The Build Log pixel-art quest map" }] },

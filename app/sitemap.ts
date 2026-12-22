@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { gitGuides } from "@/lib/git-guides";
 export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -20,5 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {url: "https://georgefifth.xyz/git-tag-example", lastModified: "2026-11-23", changeFrequency: "yearly", priority: 0.6},
     {url: "https://georgefifth.xyz/git-cherry-pick-example", lastModified: "2026-11-30", changeFrequency: "yearly", priority: 0.6},
     {url: "https://georgefifth.xyz/git-stash-example", lastModified: "2026-12-14", changeFrequency: "yearly", priority: 0.6},
+    ...gitGuides
+      .filter(({ slug }) => ["which-git-game-should-i-use", "git-switch-vs-checkout", "git-fetch-vs-pull", "git-revert-example", "git-reflog-recovery-example"].includes(slug))
+      .map(({ slug }) => ({ url: `https://georgefifth.xyz/${slug}`, lastModified: "2026-12-22", changeFrequency: "yearly" as const, priority: 0.6 })),
   ];
 }

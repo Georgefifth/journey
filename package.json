@@ -17,16 +17,18 @@
     "next": "^15.5.25",
     "posthog-js": "^1.435.6",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@types/node": "^26.5.0",
     "@types/react": "^19.2.18",
     "autoprefixer": "^10.4.19",
     "postcss": "^8.4.39",
+    "sharp": "^0.35.4",
     "tailwindcss": "^3.4.6",
-    "typescript": "^6.0.3",
-    "sharp": "^0.35.4"
+    "typescript": "^6.0.3"
   },
   "overrides": {
     "next": {

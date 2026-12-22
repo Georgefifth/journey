@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Practice your first Git commit online | GitQuest",
+  title: "How do I practice my first Git commit online? | The Build Log",
   description:
     "Practice git init, git add, and git commit in two free browser exercises. Follow the exact commands, check the commit graph, and repeat them in a real project.",
   alternates: { canonical: "/git-first-commit-practice" },

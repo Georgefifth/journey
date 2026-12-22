@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Learn Git Branching alternative: GitQuest compared",
+  title: "Is Learn Git Branching an alternative to GitQuest? | The Build Log",
   description:
     "GitQuest vs Learn Git Branching: compare the 11-level story game with broader visual lessons. Pick a guided first path or explore Git topics in a sandbox.",
   alternates: { canonical: "/learn-git-branching-alternative" },

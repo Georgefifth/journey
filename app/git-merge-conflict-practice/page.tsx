@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Practice resolving a Git merge conflict online | GitQuest",
+  title: "How can I practice resolving a Git merge conflict online? | The Build Log",
   description: "Practice a Git merge conflict in your browser. Read conflict markers, choose the final file content, stage it, and finish the merge in GitQuest.",
   alternates: { canonical: "/git-merge-conflict-practice" },
   openGraph: {

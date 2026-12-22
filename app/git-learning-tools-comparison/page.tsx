@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Git learning games compared: GitQuest, Oh My Git!, Learn Git Branching",
+  title: "How do GitQuest, Learn Git Branching, and Oh My Git! compare? | The Build Log",
   description:
     "Compare three interactive Git learning games by where you play, how you practice, and lesson scope. Try George Fifth's GitQuest browser demo.",
   alternates: { canonical: "/git-learning-tools-comparison" },

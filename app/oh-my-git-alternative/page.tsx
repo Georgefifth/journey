@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Oh My Git! alternative: try GitQuest in your browser",
+  title: "Is Oh My Git! an alternative to GitQuest? | The Build Log",
   description: "Looking for an Oh My Git! alternative? Compare GitQuest's 11 browser challenges with Oh My Git!'s downloadable game and choose how you want to practise.",
   alternates: { canonical: "/oh-my-git-alternative" },
   openGraph: {
