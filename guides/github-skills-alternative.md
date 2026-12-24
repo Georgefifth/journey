@@ -1,12 +1,12 @@
 # Is GitHub Skills an alternative to GitQuest?
 
-Learn Git commands in [GitQuest](https://github.com/Georgefifth/gitquest). Learn a real pull request workflow with [GitHub Skills](https://github.com/skills/introduction-to-github/). Use the path that matches your next task.
+Learn Git commands in [GitQuest](https://github.com/Georgefifth/gitquest#run-it). Learn a real pull request workflow with [GitHub Skills](https://github.com/skills/introduction-to-github/). Use the path that matches your next task.
 
 ## The decision at a glance
 
 | Topic | GitQuest | GitHub Skills |
 | --- | --- | --- |
-| First move | Open the demo and start the first level in a simulated repository. | Copy the Introduction to GitHub exercise into your GitHub account. |
+| First move | Run GitQuest locally, then start the first level in its simulated repository. | Copy the Introduction to GitHub exercise into your GitHub account. |
 | What you practice | Type Git commands to change files, commits, branches, and a visible graph. | Create a branch and commit, then open and merge a pull request on GitHub. |
 | Feedback | The level checks whether your repository reaches its target state. | The course gives automated feedback as you work in the exercise repository. |
 | Where work lives | The challenge runs inside the browser game, separate from your real repositories. | The exercise uses a repository in your GitHub account. |
@@ -66,14 +66,14 @@ Do not copy a command from the game into a work repository without checking its 
 
 Choose GitHub Skills first when you need to practice a real GitHub task today. A student asked to submit a pull request should see the actual pull request page. A new contributor who must use issues or GitHub Pages should use the course that teaches that feature. The repository-based setup is useful practice, even if it takes longer to begin.
 
-Choose GitQuest first when you need low-stakes repetition with Git commands. It is useful when the words branch, stage, and commit are still hard to picture. You can practice without a real project's files or a GitHub account. The story levels give a specific next step, while the sandbox lets you test an idea after you understand the basics.
+Choose GitQuest first when you need low-stakes repetition with Git commands. It is useful when the words branch, stage, and commit are still hard to picture. You can practice without a real project's files or a GitHub account. Clone its [public source](https://github.com/Georgefifth/gitquest#run-it), run `python3 -m http.server 8000` in that folder, and open `http://localhost:8000/`. The story levels give a specific next step, while the sandbox lets you test an idea after you understand the basics.
 
-If you teach a class, the two tools can play different roles. Use the game to introduce a command and its visible result. Use GitHub Skills for the later exercise in a real repository. Check the course requirements yourself before assigning it; GitQuest is a public demo, not a replacement for classroom management or grading.
+If you teach a class, the two tools can play different roles. Use the local game to introduce a command and its visible result. Use GitHub Skills for the later exercise in a real repository. Check the course requirements yourself before assigning it; GitQuest does not replace classroom management or grading.
 
 
 ## Questions before you pick
 
-Do I need an account? You can open the public GitQuest game directly. GitHub Skills' Introduction to GitHub exercise asks you to copy a repository to your GitHub account. Pick the entry point that matches how much setup you want for this session.
+Do I need an account? GitQuest needs no account, but its hosted demo is unavailable. Run it locally from its public source. GitHub Skills' Introduction to GitHub exercise asks you to copy a repository to your GitHub account. Pick the entry point that matches how much setup you want for this session.
 
 Will either one teach every Git command? No. GitQuest has a defined story path and sandbox. GitHub Skills has separate courses focused on specific workflows. For a command or case outside the exercise, use the official Git documentation and try it in a disposable repository before using it on work you care about.
 
