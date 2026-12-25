@@ -3,12 +3,16 @@ import { join } from "node:path";
 
 const guideRoot = join(process.cwd(), "guides");
 const index = readFileSync(join(guideRoot, "README.md"), "utf8");
-const entries = [...index.matchAll(/^### \[([^\]]+)\]\(([^)]+)\.md\)\s*\n\s*([^\n]+)/gm)];
+const descriptions = JSON.parse(readFileSync(join(guideRoot, "descriptions.json"), "utf8")) as Record<string, string>;
+const entries = [...index.matchAll(/^### \[([^\]]+)\]\(([^)]+)\.md\)/gm)];
+if (entries.some(([, , slug]) => !descriptions[slug])) {
+  throw new Error("A Git guide is missing its site description");
+}
 
-export const gitGuides = entries.map(([, question, slug, summary]) => ({
+export const gitGuides = entries.map(([, question, slug]) => ({
   question,
   slug,
-  description: summary.trim(),
+  description: descriptions[slug],
 }));
 
 export function guideMarkdown(slug: string): string {
