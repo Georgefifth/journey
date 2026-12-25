@@ -24,5 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...gitGuides
       .filter(({ slug }) => ["which-git-game-should-i-use", "git-switch-vs-checkout", "git-fetch-vs-pull", "git-revert-example", "git-reflog-recovery-example"].includes(slug))
       .map(({ slug }) => ({ url: `https://georgefifth.xyz/${slug}`, lastModified: "2026-12-22", changeFrequency: "yearly" as const, priority: 0.6 })),
+    {url: "https://georgefifth.xyz/terms", lastModified: "2026-10-02", changeFrequency: "yearly", priority: 0.2},
+    {url: "https://georgefifth.xyz/privacy", lastModified: "2026-10-02", changeFrequency: "yearly", priority: 0.2},
   ];
 }
