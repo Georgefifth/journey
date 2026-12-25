@@ -1,0 +1,23 @@
+{
+  "which-git-game-should-i-use": "Pick a browser or desktop game, or run GitQuest locally.",
+  "git-learning-tools-comparison": "Compare each game's format and scope.",
+  "oh-my-git-alternative": "Choose between browser commands and a downloadable card game.",
+  "learn-git-branching-alternative": "Choose between an ordered story and a larger visual lesson map.",
+  "github-skills-alternative": "Move from simulated Git commands to a real pull request exercise.",
+  "interactive-git-learning-game": "See typed commands change a Git graph.",
+  "git-first-commit-practice": "Stage and commit a file in the browser.",
+  "beginner-git-game-lesson": "Teach a first commit and branch in 35 minutes.",
+  "git-practice-before-hackathon": "Rehearse branches and commits before the event.",
+  "git-practice-exercises": "Try six graph-checked tasks, from commits to remotes.",
+  "git-branching-practice": "Create a branch and watch `main` stay put.",
+  "git-switch-vs-checkout": "Change branches with a clear command and keep file restoration separate.",
+  "git-merge-conflict-practice": "Edit conflict markers and finish a merge.",
+  "git-tag-example": "Mark a commit and check its place on a graph.",
+  "git-fetch-vs-pull": "Inspect a remote commit before updating your local branch.",
+  "git-stash-example": "Stash a draft, finish another task, and bring the draft back.",
+  "git-cherry-pick-example": "Copy one finished fix without merging unfinished work.",
+  "git-rebase-practice": "Replay feature work above the latest main commit and check the graph.",
+  "git-revert-example": "Revert one change and keep the original history.",
+  "git-reset-hard-head-1": "Rewind one simulated commit and check what the branch loses.",
+  "git-reflog-recovery-example": "Find the old tip in reflog and save it on a rescue branch."
+}
