@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://georgefifth.xyz
+Sitemap: https://georgefifth.xyz/sitemap.xml
