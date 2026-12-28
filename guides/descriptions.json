@@ -18,6 +18,7 @@
   "git-cherry-pick-example": "Copy one finished fix without merging unfinished work.",
   "git-rebase-practice": "Replay feature work above the latest main commit and check the graph.",
   "git-revert-example": "Revert one change and keep the original history.",
+  "git-unstage-file": "Remove a file from the next commit while keeping its edits.",
   "git-reset-hard-head-1": "Rewind one simulated commit and check what the branch loses.",
   "git-reflog-recovery-example": "Find the old tip in reflog and save it on a rescue branch."
 }

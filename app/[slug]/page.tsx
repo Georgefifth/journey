@@ -10,6 +10,7 @@ const missingSlugs = [
   "git-fetch-vs-pull",
   "git-revert-example",
   "git-reflog-recovery-example",
+  "git-unstage-file",
 ] as const;
 
 export const dynamicParams = false;
