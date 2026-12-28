@@ -92,6 +92,6 @@ If you want to inspect an old commit, `git switch --detach <commit>` makes that 
 
 Previous guide: [How can I practice Git branching in a browser game?](git-branching-practice.md).
 
-Next guide: [How can I practice resolving a Git merge conflict online?](git-merge-conflict-practice.md).
+Next guide: [How do I delete a Git branch safely?](git-delete-branch.md).
 
 All guides: [Git guide index](README.md).

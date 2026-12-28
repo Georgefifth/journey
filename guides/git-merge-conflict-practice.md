@@ -12,7 +12,7 @@ Repeat this skill in a disposable local repository before resolving a conflict i
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-merge-conflict-practice.md
 
-Previous guide: [Should I use Git switch or checkout to change branches?](git-switch-vs-checkout.md).
+Previous guide: [How do I delete a Git branch safely?](git-delete-branch.md).
 
 Next guide: [Git tag example: mark a commit and check the graph](git-tag-example.md).
 
