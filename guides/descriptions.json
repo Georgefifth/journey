@@ -11,6 +11,7 @@
   "git-practice-exercises": "Try six graph-checked tasks, from commits to remotes.",
   "git-branching-practice": "Create a branch and watch `main` stay put.",
   "git-switch-vs-checkout": "Change branches with a clear command and keep file restoration separate.",
+  "git-delete-branch": "Check branch commits, delete a merged local branch, and remove a remote branch safely.",
   "git-merge-conflict-practice": "Edit conflict markers and finish a merge.",
   "git-tag-example": "Mark a commit and check its place on a graph.",
   "git-fetch-vs-pull": "Inspect a remote commit before updating your local branch.",
