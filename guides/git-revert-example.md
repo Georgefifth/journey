@@ -91,7 +91,7 @@ For a merge commit, plain `git revert <merge-hash>` is not enough. Git needs a m
 
 If you want to move one finished commit between branches instead of undoing it, use the [Git cherry-pick example](git-cherry-pick-example.md). The [guide index](README.md) lists all the readable Git lessons.
 
-Previous guide: [How do I practice Git rebase in GitQuest?](git-rebase-practice.md).
+Previous guide: [How do I correct my latest Git commit message?](git-commit-amend-message.md).
 
 Next guide: [How do I practice git reset --hard HEAD~1 safely?](git-reset-hard-head-1.md).
 

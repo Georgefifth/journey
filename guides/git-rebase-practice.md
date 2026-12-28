@@ -25,6 +25,6 @@ Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-r
 
 Previous guide: [Git cherry-pick example: move one fix to another branch](git-cherry-pick-example.md).
 
-Next guide: [Git revert example: undo one commit without changing history](git-revert-example.md).
+Next guide: [How do I unstage a file in Git without losing my edits?](git-unstage-file.md).
 
 All guides: [Git guide index](README.md).
