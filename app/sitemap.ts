@@ -22,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {url: "https://georgefifth.xyz/git-cherry-pick-example", lastModified: "2026-11-30", changeFrequency: "yearly", priority: 0.6},
     {url: "https://georgefifth.xyz/git-stash-example", lastModified: "2026-12-14", changeFrequency: "yearly", priority: 0.6},
     ...gitGuides
-      .filter(({ slug }) => ["which-git-game-should-i-use", "git-switch-vs-checkout", "git-fetch-vs-pull", "git-revert-example", "git-reflog-recovery-example"].includes(slug))
-      .map(({ slug }) => ({ url: `https://georgefifth.xyz/${slug}`, lastModified: "2026-12-22", changeFrequency: "yearly" as const, priority: 0.6 })),
+      .filter(({ slug }) => ["which-git-game-should-i-use", "git-switch-vs-checkout", "git-fetch-vs-pull", "git-revert-example", "git-reflog-recovery-example", "git-unstage-file"].includes(slug))
+      .map(({ slug }) => ({ url: `https://georgefifth.xyz/${slug}`, lastModified: slug === "git-unstage-file" ? "2026-12-28" : "2026-12-22", changeFrequency: "yearly" as const, priority: 0.6 })),
   ];
 }

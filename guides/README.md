@@ -1,8 +1,8 @@
 # Git learning guides
 
-Students and first-time Git learners can practise with 21 free Git guides and exercises, from first commits to tool comparisons, before using Git in a project.
+Students and first-time Git learners can practise with 22 free Git guides and exercises, from first commits to tool comparisons, before using Git in a project.
 
-George Fifth's GitQuest is a browser-based Git practice game. The repository has **16 Git learning page routes**. This public set contains **21 readable guides**.
+George Fifth's GitQuest is a browser-based Git practice game. The repository has **22 Git learning page routes** in its current code. This public set contains **22 readable guides**.
 
 ## Choose a way to learn and start
 
@@ -45,6 +45,8 @@ George Fifth's GitQuest is a browser-based Git practice game. The repository has
 ### [How do I practice Git rebase?](git-rebase-practice.md)
 
 ## Undo changes and recover work
+
+### [How do I unstage a file in Git without losing my edits?](git-unstage-file.md)
 
 ### [How do I undo one Git commit?](git-revert-example.md)
 
