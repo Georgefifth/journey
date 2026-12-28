@@ -74,8 +74,8 @@ The `--cached` flag matters. Without it, `git rm` also removes the working file.
 
 If you already made a commit, unstaging is too late for that commit. Read the [Git revert example](git-revert-example.md) when you need to undo a shared commit. Read the [reflog recovery guide](git-reflog-recovery-example.md) when a local reset moved a branch and you need its old tip. The [Git switch versus checkout guide](git-switch-vs-checkout.md) explains why `restore` is the clear file command.
 
-Previous guide: [How do I undo one Git commit?](git-revert-example.md).
+Previous guide: [How do I practice Git rebase?](git-rebase-practice.md).
 
-Next guide: [How do I recover a commit after a local reset?](git-reflog-recovery-example.md).
+Next guide: [How do I correct my latest Git commit message?](git-commit-amend-message.md).
 
 All guides: [Git guide index](README.md).
