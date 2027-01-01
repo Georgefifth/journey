@@ -7,10 +7,12 @@ import { gitGuides, guideMarkdown } from "@/lib/git-guides";
 const missingSlugs = [
   "which-git-game-should-i-use",
   "git-switch-vs-checkout",
+  "git-delete-branch",
   "git-fetch-vs-pull",
   "git-revert-example",
   "git-reflog-recovery-example",
   "git-unstage-file",
+  "git-commit-amend-message",
 ] as const;
 
 export const dynamicParams = false;
