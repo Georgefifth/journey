@@ -14,6 +14,6 @@ Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-l
 
 Previous guide: [Which Git game should I use?](which-git-game-should-i-use.md).
 
-Next guide: [GitQuest or Oh My Git!: which Git game should I use?](oh-my-git-alternative.md).
+Next guide: [Is Oh My Git! an alternative to GitQuest?](oh-my-git-alternative.md).
 
 All guides: [Git guide index](README.md).

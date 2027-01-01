@@ -14,8 +14,8 @@ Sources: [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest s
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/learn-git-branching-alternative.md
 
-Previous guide: [GitQuest or Oh My Git!: which Git game should I use?](oh-my-git-alternative.md).
+Previous guide: [Is Oh My Git! an alternative to GitQuest?](oh-my-git-alternative.md).
 
-Next guide: [GitHub Skills alternative for Git practice](github-skills-alternative.md).
+Next guide: [Is GitHub Skills an alternative to GitQuest?](github-skills-alternative.md).
 
 All guides: [Git guide index](README.md).

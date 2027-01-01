@@ -14,6 +14,6 @@ Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-m
 
 Previous guide: [How do I delete a Git branch safely?](git-delete-branch.md).
 
-Next guide: [Git tag example: mark a commit and check the graph](git-tag-example.md).
+Next guide: [What is a Git tag example I can practice?](git-tag-example.md).
 
 All guides: [Git guide index](README.md).

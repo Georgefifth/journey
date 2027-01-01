@@ -12,7 +12,7 @@ The game helps you connect commands to graph changes. It does not replace practi
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/interactive-git-learning-game.md
 
-Previous guide: [GitHub Skills alternative for Git practice](github-skills-alternative.md).
+Previous guide: [Is GitHub Skills an alternative to GitQuest?](github-skills-alternative.md).
 
 Next guide: [How do I practice my first Git commit online?](git-first-commit-practice.md).
 

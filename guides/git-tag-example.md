@@ -54,6 +54,6 @@ Try the [six Git practice exercises](git-practice-exercises.md) for a longer gra
 
 Previous guide: [How can I practice resolving a Git merge conflict online?](git-merge-conflict-practice.md).
 
-Next guide: [Git fetch vs pull: inspect remote changes before updating your branch](git-fetch-vs-pull.md).
+Next guide: [What is the difference between Git fetch and pull?](git-fetch-vs-pull.md).
 
 All guides: [Git guide index](README.md).

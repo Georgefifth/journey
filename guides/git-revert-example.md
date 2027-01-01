@@ -93,6 +93,6 @@ If you want to move one finished commit between branches instead of undoing it, 
 
 Previous guide: [How do I correct my latest Git commit message?](git-commit-amend-message.md).
 
-Next guide: [How do I practice git reset --hard HEAD~1 safely?](git-reset-hard-head-1.md).
+Next guide: [How do I practice Git reset --hard HEAD~1?](git-reset-hard-head-1.md).
 
 All guides: [Git guide index](README.md).
