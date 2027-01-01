@@ -83,7 +83,7 @@ Sources: [GitQuest source](https://github.com/Georgefifth/gitquest), [GitQuest s
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/github-skills-alternative.md
 
-Previous guide: [GitQuest or Learn Git Branching: which should I use?](learn-git-branching-alternative.md).
+Previous guide: [Is Learn Git Branching an alternative to GitQuest?](learn-git-branching-alternative.md).
 
 Next guide: [Where can I play an interactive Git learning game in my browser?](interactive-git-learning-game.md).
 

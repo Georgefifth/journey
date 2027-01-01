@@ -24,8 +24,8 @@ More: [Rebase practice](git-rebase-practice.md), [GitQuest source](https://githu
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-reset-hard-head-1.md
 
-Previous guide: [Git revert example: undo one commit without changing history](git-revert-example.md).
+Previous guide: [How do I undo one Git commit?](git-revert-example.md).
 
-Next guide: [Git reflog example: recover a commit after a local reset](git-reflog-recovery-example.md).
+Next guide: [How do I recover a commit after a local reset?](git-reflog-recovery-example.md).
 
 All guides: [Git guide index](README.md).

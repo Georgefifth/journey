@@ -23,7 +23,7 @@ More: [Git branching practice](git-branching-practice.md), [Git merge conflict p
 
 Canonical guide: https://github.com/Georgefifth/journey/blob/master/guides/git-rebase-practice.md
 
-Previous guide: [Git cherry-pick example: move one fix to another branch](git-cherry-pick-example.md).
+Previous guide: [How do I cherry-pick one Git commit?](git-cherry-pick-example.md).
 
 Next guide: [How do I unstage a file in Git without losing my edits?](git-unstage-file.md).
 

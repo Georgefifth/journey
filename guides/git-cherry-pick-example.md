@@ -89,8 +89,8 @@ To move a line of commits onto a new base, follow the [GitQuest rebase lesson](g
 
 The [official Git cherry-pick manual](https://git-scm.com/docs/git-cherry-pick) describes the command and its conflict controls. To practice a different history change, try the [Git rebase practice guide](git-rebase-practice.md). The [guide index](README.md) lists the full learning set.
 
-Previous guide: [Git stash example: pause unfinished work and bring it back](git-stash-example.md).
+Previous guide: [How do I save and restore an unfinished Git edit?](git-stash-example.md).
 
-Next guide: [How do I practice Git rebase in GitQuest?](git-rebase-practice.md).
+Next guide: [How do I practice Git rebase?](git-rebase-practice.md).
 
 All guides: [Git guide index](README.md).
